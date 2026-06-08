@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Weather Dashboard Pro</title>
+
+```
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css" />
+```
+
+</head>
+
+<body>
+
+```
+<button id="themeBtn">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <h1 class="app-title">🌦 Weather Pro</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Search city...">
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+
+        </div>
+
+        <button
+            class="location-btn"
+            onclick="getLocationWeather()">
+
+            📍 Current Location
+
+        </button>
+
+        <!-- WEATHER CARD -->
+
+        <div id="weather" class="weather-card">
+
+            <h2 class="city-name">
+                Search a City
+            </h2>
+
+            <img
+                id="weatherIcon"
+                src=""
+                alt="Weather Icon"
+                style="display:none;">
+
+            <h1 class="temperature">
+                --
+            </h1>
+
+            <p class="condition">
+                Weather Condition
+            </p>
+
+            <p class="feels-like">
+                Feels Like --
+            </p>
+
+        </div>
+
+        <!-- DETAILS -->
+
+        <div class="details-grid">
+
+            <div class="detail-card">
+                <h3>💧 Humidity</h3>
+                <p id="humidity">--</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>🌬 Wind</h3>
+                <p id="wind">--</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>🌡 Pressure</h3>
+                <p id="pressure">--</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>👁 Visibility</h3>
+                <p id="visibility">--</p>
+            </div>
+
+        </div>
+
+        <!-- INSIGHT -->
+
+        <div class="insight-card">
+
+            <h3>💡 Weather Insight</h3>
+
+            <p id="insight">
+                Search a city to get weather insights.
+            </p>
+
+        </div>
+
+        <!-- RECENT SEARCHES -->
+
+        <div class="insight-card">
+
+            <h3>🕒 Recent Searches</h3>
+
+            <div id="recentSearches">
+                No recent searches
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <div class="app-footer">
+
+            <p>
+                Powered by OpenWeather API
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <!-- HOURLY FORECAST -->
+
+        <div class="forecast-section">
+
+            <h2>⏰ Hourly Forecast</h2>
+
+            <div
+                id="hourlyForecast"
+                class="hourly-container">
+
+            </div>
+
+        </div>
+
+        <!-- DAILY FORECAST -->
+
+        <div class="forecast-section">
+
+            <h2>📅 5 Day Forecast</h2>
+
+            <div
+                id="dailyForecast"
+                class="daily-container">
+
+            </div>
+
+        </div>
+
+        <!-- MAP -->
+
+        <div class="map-section">
+
+            <h2>🗺 Weather Map</h2>
+
+            <div id="map"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LOADER -->
+
+<div id="loader" class="loader hidden"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+```
+
+</body>
+
+</html>
